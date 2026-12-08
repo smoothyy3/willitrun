@@ -9,7 +9,7 @@ description = "Will your ML model run on your device? Find out in one command."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.9"
-authors = [{ name = "Jonas" }]
+authors = [{ name = "Jonas Möbes" }]
 keywords = ["machine-learning", "inference", "benchmark", "gpu", "edge-ai", "jetson", "deployment"]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -61,6 +61,7 @@ willitrun = "willitrun.cli:main"
 [project.urls]
 Homepage = "https://github.com/smoothyy3/willitrun"
 Issues = "https://github.com/smoothyy3/willitrun/issues"
+Author = "https://smoothyy3.github.io"
 
 [tool.setuptools.packages.find]
 include = ["willitrun*"]
